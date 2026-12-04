@@ -51,4 +51,11 @@ public class Produto {
         }
         this.quantidade = quantidade;
     }
+
+    public void exibirInformacoes(){
+        System.out.println("ID: " + id);
+        System.out.println("Nome: " + nome);
+        System.out.println("Preço:R$ " + preco);
+        System.out.println("Quantidade: " + quantidade);
+    }
 }
